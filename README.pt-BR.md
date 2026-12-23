@@ -1,10 +1,6 @@
-<p align="center">
-  <a href="README.md">
-    <img src="https://img.shields.io/badge/🇺🇸%20English-2f81f7?style=for-the-badge" alt="English">
-  </a>
-  <a href="README.pt-BR.md">
-    <img src="https://img.shields.io/badge/🇧🇷%20Português-009c3b?style=for-the-badge" alt="Português">
-  </a>
+<p align="left">
+  🇺🇸 <a href="README.md"><img src="https://img.shields.io/badge/English-2f81f7?style=for-the-badge" alt="English"></a>
+  🇧🇷 <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Português-009c3b?style=for-the-badge" alt="Português"></a>
 </p>
 
 # 👋 Olá, eu sou o Daniel!
