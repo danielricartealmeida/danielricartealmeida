@@ -1,6 +1,6 @@
 <p align="left">
-  <a href="README.md"><img src="assets/english-badge.svg" alt="English"></a>
-  <a href="README.pt-BR.md"><img src="assets/portuguese-badge.svg" alt="Português"></a>
+  <a href="README.md"><img src="assets/english-badge.png" alt="English"></a>
+  <a href="README.pt-BR.md"><img src="assets/portuguese-badge.png" alt="Português"></a>
 </p>
 
 # 👋 Olá, eu sou o Daniel!
