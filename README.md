@@ -1,6 +1,6 @@
 <p align="left">
-  <a href="README.md"><img src="https://flagcdn.com/w20/us.png" alt="United States" width="20"> <img src="https://img.shields.io/badge/English-2f81f7?style=for-the-badge" alt="English"></a>
-  <a href="README.pt-BR.md"><img src="https://flagcdn.com/w20/br.png" alt="Brazil" width="20"> <img src="https://img.shields.io/badge/Português-009c3b?style=for-the-badge" alt="Português"></a>
+  <a href="README.md"><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f1fa-1f1f8.svg" alt="United States" width="28" height="28" valign="middle"> <img src="https://img.shields.io/badge/English-2f81f7?style=for-the-badge" alt="English"></a>
+  <a href="README.pt-BR.md"><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f1e7-1f1f7.svg" alt="Brazil" width="28" height="28" valign="middle"> <img src="https://img.shields.io/badge/Português-009c3b?style=for-the-badge" alt="Português"></a>
 </p>
 
 # 👋 Hi, I'm Daniel!
