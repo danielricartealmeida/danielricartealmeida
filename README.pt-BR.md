@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-<p align="center"><strong>Desenvolvimento de software · Redes de computadores · Automação</strong></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ticker-pt-dark.svg"><img src="assets/ticker-pt-light.svg" alt="Desenvolvimento de software · Redes de computadores · Automação" width="100%"></picture></p>
 <p align="center"><em>Transformando problemas do cotidiano em soluções através da tecnologia.</em></p>
 
 ## 👋 Sobre mim
@@ -15,9 +15,35 @@
 - 🎓 Estudante de ADS e Redes de Computadores.
 - ⚙️ Atuo com TI, infraestrutura e automação de processos em uma empresa familiar.
 - 🧩 Curioso por matemática, lógica e segurança da informação.
-- 🎸 Fora da programação, gosto de música e edição de vídeo.
 
-## 🧰 Projetos em destaque
+## 🎯 Áreas de interesse
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-code.svg" width="32" alt=""> <strong>Desenvolvimento de software</strong></td>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-network.svg" width="32" alt=""> <strong>Infraestrutura e redes</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-terminal.svg" width="32" alt=""> <strong>Automação</strong></td>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-shield.svg" width="32" alt=""> <strong>Cibersegurança</strong></td>
+  </tr>
+</table>
+
+## 🎸 Além do código
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-music.svg" width="32" alt=""> <strong>Música</strong><br>Multi-instrumentista</td>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-math.svg" width="32" alt=""> <strong>Matemática</strong><br>Lógica e resolução de problemas</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-game.svg" width="32" alt=""> <strong>Jogos</strong><br>Estratégia, FPS e puzzles</td>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-video.svg" width="32" alt=""> <strong>Edição de vídeo</strong><br>Produção audiovisual</td>
+  </tr>
+</table>
+
+<details open>
+<summary><strong>🧰 Projetos em destaque</strong></summary>
 
 <table width="100%">
   <tr>
@@ -60,7 +86,10 @@
 
 [Ver todos os repositórios →](https://github.com/danielricartealmeida?tab=repositories)
 
-## 💻 Tecnologias e ferramentas
+</details>
+
+<details>
+<summary><strong>💻 Tecnologias e ferramentas</strong></summary>
 
 **Desenvolvimento**  
 <img src="assets/csharp.svg" alt="C#" height="28"> <img src="assets/dotnet.svg" alt=".NET" height="28"> <img src="assets/wpf.svg" alt="WPF" height="28"> <img src="assets/c.svg" alt="C" height="28">
@@ -74,9 +103,14 @@
 **Plataformas**  
 <img src="assets/windows.svg" alt="Windows" height="28"> <img src="assets/linux.svg" alt="Linux" height="28">
 
-## 📚 Foco atual
+</details>
+
+<details>
+<summary><strong>📚 Foco atual</strong></summary>
 
 **C# e .NET** · Arquitetura de software · Redes e segurança
+
+</details>
 
 ---
 

@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-<p align="center"><strong>Software Development · Computer Networks · Automation</strong></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ticker-en-dark.svg"><img src="assets/ticker-en-light.svg" alt="Software Development · Computer Networks · Automation" width="100%"></picture></p>
 <p align="center"><em>Turning everyday problems into practical software solutions.</em></p>
 
 ## 👋 About me
@@ -15,9 +15,35 @@
 - 🎓 Systems Analysis and Development & Computer Networks student.
 - ⚙️ IT, infrastructure and process automation at a family-owned business.
 - 🧩 Curious about mathematics, logic and information security.
-- 🎸 Outside programming, I enjoy music and video editing.
 
-## 🧰 Featured projects
+## 🎯 Areas of interest
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-code.svg" width="32" alt=""> <strong>Software development</strong></td>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-network.svg" width="32" alt=""> <strong>Infrastructure and networks</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-terminal.svg" width="32" alt=""> <strong>Automation</strong></td>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-shield.svg" width="32" alt=""> <strong>Cybersecurity</strong></td>
+  </tr>
+</table>
+
+## 🎸 Beyond the code
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-music.svg" width="32" alt=""> <strong>Music</strong><br>Multi-instrumentalist</td>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-math.svg" width="32" alt=""> <strong>Mathematics</strong><br>Logic and problem-solving</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-game.svg" width="32" alt=""> <strong>Gaming</strong><br>Strategy, FPS and puzzles</td>
+    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-video.svg" width="32" alt=""> <strong>Video editing</strong><br>Audiovisual production</td>
+  </tr>
+</table>
+
+<details open>
+<summary><strong>🧰 Featured projects</strong></summary>
 
 <table width="100%">
   <tr>
@@ -60,7 +86,10 @@
 
 [View all repositories →](https://github.com/danielricartealmeida?tab=repositories)
 
-## 💻 Technologies and tools
+</details>
+
+<details>
+<summary><strong>💻 Technologies and tools</strong></summary>
 
 **Development**  
 <img src="assets/csharp.svg" alt="C#" height="28"> <img src="assets/dotnet.svg" alt=".NET" height="28"> <img src="assets/wpf.svg" alt="WPF" height="28"> <img src="assets/c.svg" alt="C" height="28">
@@ -74,9 +103,14 @@
 **Platforms**  
 <img src="assets/windows.svg" alt="Windows" height="28"> <img src="assets/linux.svg" alt="Linux" height="28">
 
-## 📚 Current focus
+</details>
+
+<details>
+<summary><strong>📚 Current focus</strong></summary>
 
 **C# and .NET** · Software architecture · Networks and security
+
+</details>
 
 ---
 
