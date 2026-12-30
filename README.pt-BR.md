@@ -20,12 +20,12 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-code.svg" width="32" alt=""> <strong>Desenvolvimento de software</strong></td>
-    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-network.svg" width="32" alt=""> <strong>Infraestrutura e redes</strong></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-code.svg" width="32" alt=""><br><strong>Desenvolvimento de software</strong></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-network.svg" width="32" alt=""><br><strong>Infraestrutura e redes</strong></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-terminal.svg" width="32" alt=""> <strong>Automação</strong></td>
-    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-shield.svg" width="32" alt=""> <strong>Cibersegurança</strong></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-terminal.svg" width="32" alt=""><br><strong>Automação</strong></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-shield.svg" width="32" alt=""><br><strong>Cibersegurança</strong></td>
   </tr>
 </table>
 
@@ -33,12 +33,12 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-music.svg" width="32" alt=""> <strong>Música</strong><br>Multi-instrumentista</td>
-    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-math.svg" width="32" alt=""> <strong>Matemática</strong><br>Lógica e resolução de problemas</td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-music.svg" width="32" alt=""><br><strong>Música</strong><br>Multi-instrumentista</td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-math.svg" width="32" alt=""><br><strong>Matemática</strong><br>Lógica e resolução de problemas</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-game.svg" width="32" alt=""> <strong>Jogos</strong><br>Estratégia, FPS e puzzles</td>
-    <td width="50%" valign="top"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-video.svg" width="32" alt=""> <strong>Edição de vídeo</strong><br>Produção audiovisual</td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-game.svg" width="32" alt=""><br><strong>Jogos</strong><br>Estratégia, FPS e puzzles</td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-video.svg" width="32" alt=""><br><strong>Edição de vídeo</strong><br>Produção audiovisual</td>
   </tr>
 </table>
 
