@@ -47,40 +47,12 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <img src="assets/card-width.svg" width="400" height="1" alt=""><br>
-      <img src="assets/project-tabmix.svg" alt="" width="42" valign="middle">
-      <strong><a href="https://github.com/danielricartealmeida/TabMix">TabMix</a></strong>
-      <br>Roteie o áudio de uma aba.
-      <br><br>
-      <img src="assets/javascript.svg" alt="JavaScript" height="21">
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/card-width.svg" width="400" height="1" alt=""><br>
-      <img src="assets/project-folders.svg" alt="" width="42" valign="middle">
-      <strong><a href="https://github.com/danielricartealmeida/OrganizadordePastas">Organizador de Pastas</a></strong>
-      <br>Organize pastas por mês.
-      <br><br>
-      <img src="assets/batch.svg" alt="Batch" height="21"> <img src="assets/powershell.svg" alt="PowerShell" height="21">
-    </td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/project-tabmix.svg" alt="" width="42"><br><strong><a href="https://github.com/danielricartealmeida/TabMix">TabMix</a></strong><br>Roteie o áudio de uma aba.<br><br><img src="assets/javascript.svg" alt="JavaScript" height="21"><br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/project-folders.svg" alt="" width="42"><br><strong><a href="https://github.com/danielricartealmeida/OrganizadordePastas">Organizador de Pastas</a></strong><br>Organize pastas por mês.<br><br><img src="assets/batch.svg" alt="Batch" height="21"> <img src="assets/powershell.svg" alt="PowerShell" height="21"><br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="assets/card-width.svg" width="400" height="1" alt=""><br>
-      <img src="assets/project-calc.svg" alt="" width="42" valign="middle">
-      <strong><a href="https://github.com/danielricartealmeida/CalcCSharp">CalcCSharp</a></strong>
-      <br>Calculadora de estudo em C#.
-      <br><br>
-      <img src="assets/csharp.svg" alt="C#" height="21">
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/card-width.svg" width="400" height="1" alt=""><br>
-      <img src="assets/project-faesa.svg" alt="" width="42" valign="middle">
-      <strong><a href="https://github.com/danielricartealmeida/ReformulacaoInterfaceFAESA">Reformulação FAESA</a></strong>
-      <br>Redesign de portal acadêmico.
-      <br><br>
-      <img src="assets/html.svg" alt="HTML5" height="21"> <img src="assets/css.svg" alt="CSS3" height="21"> <img src="assets/javascript.svg" alt="JavaScript" height="21">
-    </td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/project-calc.svg" alt="" width="42"><br><strong><a href="https://github.com/danielricartealmeida/CalcCSharp">CalcCSharp</a></strong><br>Calculadora de estudo em C#.<br><br><img src="assets/csharp.svg" alt="C#" height="21"><br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/project-faesa.svg" alt="" width="42"><br><strong><a href="https://github.com/danielricartealmeida/ReformulacaoInterfaceFAESA">Reformulação FAESA</a></strong><br>Redesign de portal acadêmico.<br><br><img src="assets/html.svg" alt="HTML5" height="21"> <img src="assets/css.svg" alt="CSS3" height="21"> <img src="assets/javascript.svg" alt="JavaScript" height="21"><br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
   </tr>
 </table>
 
