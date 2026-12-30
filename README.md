@@ -22,33 +22,37 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/project-tabmix.svg" alt="" width="42" align="left">
+      <img src="assets/card-width.svg" width="400" height="1" alt=""><br>
+      <img src="assets/project-tabmix.svg" alt="" width="42" valign="middle">
       <strong><a href="https://github.com/danielricartealmeida/TabMix">TabMix</a></strong>
       <br>Route browser-tab audio.
-      <br clear="both"><br>
+      <br><br>
       <img src="assets/javascript.svg" alt="JavaScript" height="21">
     </td>
     <td width="50%" valign="top">
-      <img src="assets/project-folders.svg" alt="" width="42" align="left">
+      <img src="assets/card-width.svg" width="400" height="1" alt=""><br>
+      <img src="assets/project-folders.svg" alt="" width="42" valign="middle">
       <strong><a href="https://github.com/danielricartealmeida/OrganizadordePastas">Organizador de Pastas</a></strong>
       <br>Organize folders by month.
-      <br clear="both"><br>
+      <br><br>
       <img src="assets/batch.svg" alt="Batch" height="21"> <img src="assets/powershell.svg" alt="PowerShell" height="21">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/project-calc.svg" alt="" width="42" align="left">
+      <img src="assets/card-width.svg" width="400" height="1" alt=""><br>
+      <img src="assets/project-calc.svg" alt="" width="42" valign="middle">
       <strong><a href="https://github.com/danielricartealmeida/CalcCSharp">CalcCSharp</a></strong>
       <br>Practical C# calculator.
-      <br clear="both"><br>
+      <br><br>
       <img src="assets/csharp.svg" alt="C#" height="21">
     </td>
     <td width="50%" valign="top">
-      <img src="assets/project-faesa.svg" alt="" width="42" align="left">
+      <img src="assets/card-width.svg" width="400" height="1" alt=""><br>
+      <img src="assets/project-faesa.svg" alt="" width="42" valign="middle">
       <strong><a href="https://github.com/danielricartealmeida/ReformulacaoInterfaceFAESA">Reformulação FAESA</a></strong>
       <br>Academic portal redesign.
-      <br clear="both"><br>
+      <br><br>
       <img src="assets/html.svg" alt="HTML5" height="21"> <img src="assets/css.svg" alt="CSS3" height="21"> <img src="assets/javascript.svg" alt="JavaScript" height="21">
     </td>
   </tr>
