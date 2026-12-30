@@ -1,54 +1,79 @@
-<p align="left">
-  <a href="README.md"><img src="assets/english-badge.png" alt="English"></a>
-  <a href="README.pt-BR.md"><img src="assets/portuguese-badge.png" alt="Português"></a>
+<p align="center"><a href="README.md"><img src="assets/lang-en.svg" alt="English"></a> <a href="README.pt-BR.md"><img src="assets/lang-pt-active.svg" alt="Português"></a></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="Daniel Ricarte — danielricartealmeida" width="100%">
+  </picture>
 </p>
 
-# 👋 Olá, eu sou o Daniel!
+<p align="center"><strong>Desenvolvimento de software · Redes de computadores · Automação</strong></p>
+<p align="center"><em>Transformando problemas do cotidiano em soluções através da tecnologia.</em></p>
 
-## 💻 Sobre mim
+## 👋 Sobre mim
 
-- 📚 Sou estudante de Análise e Desenvolvimento de Sistemas, Redes de Computadores e Matemática, interessado em desenvolvimento de software, automação e redes de computadores.
-- ⚙️ Gosto de entender como as coisas funcionam e criar fluxos e soluções para simplificar tarefas do dia a dia, que mais tarde viram códigos.
-- 🛠️ Atualmente trabalho com tecnologia, infraestrutura e melhoria de processos na empresa da minha família.
-- 📚 Estou aprofundando meus conhecimentos em C# e .NET com projetos práticos.
-- 🌐 Também tenho interesse em redes de computadores e segurança da informação.
-- 🎵 Além da tecnologia, gosto de música, instrumentos e edição de vídeos.
-- 🧭 Estou explorando diferentes áreas da TI para descobrir qual caminho seguir.
+- 🎓 Estudante de ADS e Redes de Computadores.
+- ⚙️ Atuo com TI, infraestrutura e automação de processos em uma empresa familiar.
+- 🧩 Curioso por matemática, lógica e segurança da informação.
+- 🎸 Fora da programação, gosto de música e edição de vídeo.
 
-## 📚 Aprendendo atualmente
+## 🧰 Projetos em destaque
 
-- Desenvolvimento de aplicações com C# e .NET.
-- Versionamento de projetos com Git e GitHub.
-- Redes de computadores.
-- Estudo de teoremas e tópicos avançados de matemática.
-- Um pouco de HTML, CSS e JavaScript para me divertir com frontend.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/project-tabmix.svg" alt="" width="42" align="left">
+      <strong><a href="https://github.com/danielricartealmeida/TabMix">TabMix</a></strong>
+      <br>Roteie o áudio de uma aba.
+      <br clear="both"><br>
+      <img src="assets/javascript.svg" alt="JavaScript" height="21">
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/project-folders.svg" alt="" width="42" align="left">
+      <strong><a href="https://github.com/danielricartealmeida/OrganizadordePastas">Organizador de Pastas</a></strong>
+      <br>Organize pastas por mês.
+      <br clear="both"><br>
+      <img src="assets/batch.svg" alt="Batch" height="21"> <img src="assets/powershell.svg" alt="PowerShell" height="21">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/project-calc.svg" alt="" width="42" align="left">
+      <strong><a href="https://github.com/danielricartealmeida/CalcCSharp">CalcCSharp</a></strong>
+      <br>Calculadora de estudo em C#.
+      <br clear="both"><br>
+      <img src="assets/csharp.svg" alt="C#" height="21">
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/project-faesa.svg" alt="" width="42" align="left">
+      <strong><a href="https://github.com/danielricartealmeida/ReformulacaoInterfaceFAESA">Reformulação FAESA</a></strong>
+      <br>Redesign de portal acadêmico.
+      <br clear="both"><br>
+      <img src="assets/html.svg" alt="HTML5" height="21"> <img src="assets/css.svg" alt="CSS3" height="21"> <img src="assets/javascript.svg" alt="JavaScript" height="21">
+    </td>
+  </tr>
+</table>
 
-## 🚀 Minhas skills
+[Ver todos os repositórios →](https://github.com/danielricartealmeida?tab=repositories)
 
-<p>
-  <img src="https://raw.githubusercontent.com/dotnet/brand/main/logo/language-icons/csharp-72.svg" alt="C#" title="C#" width="40" height="40" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg" alt=".NET" title=".NET" width="40" height="40" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="Visual Studio Code" title="Visual Studio Code" width="40" height="40" />
-</p>
+## 💻 Tecnologias e ferramentas
 
-## ⭐ Informações sobre minha conta GitHub
+**Desenvolvimento**  
+<img src="assets/csharp.svg" alt="C#" height="28"> <img src="assets/dotnet.svg" alt=".NET" height="28"> <img src="assets/wpf.svg" alt="WPF" height="28"> <img src="assets/c.svg" alt="C" height="28">
 
-<p>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danielricartealmeida&theme=dracula&layout=compact&langs_count=8" alt="Resumo das linguagens" />
-</p>
+**Web**  
+<img src="assets/html.svg" alt="HTML5" height="28"> <img src="assets/css.svg" alt="CSS3" height="28"> <img src="assets/javascript.svg" alt="JavaScript" height="28">
 
-[![Overview](https://img.shields.io/badge/Overview-Daniel-fff0c2?style=for-the-badge&logo=github&logoColor=white&labelColor=555)](https://github.com/danielricartealmeida)
+**Automação e ferramentas**  
+<img src="assets/powershell.svg" alt="PowerShell" height="28"> <img src="assets/batch.svg" alt="Batch" height="28"> <img src="assets/git.svg" alt="Git" height="28"> <img src="assets/github.svg" alt="GitHub" height="28"> <img src="assets/vscode.svg" alt="VS Code" height="28">
+
+**Plataformas**  
+<img src="assets/windows.svg" alt="Windows" height="28"> <img src="assets/linux.svg" alt="Linux" height="28">
+
+## 📚 Foco atual
+
+**C# e .NET** · Arquitetura de software · Redes e segurança
 
 ---
 
-Aprendendo na prática, um problema resolvido de cada vez.
+<p align="center"><em>Aprendendo na prática, um problema resolvido de cada vez.</em></p>
