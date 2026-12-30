@@ -20,12 +20,12 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-code.svg" width="32" alt=""><br><strong>Software development</strong></td>
-    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-network.svg" width="32" alt=""><br><strong>Infrastructure and networks</strong></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-code.svg" width="32" alt=""><br><strong>Software development</strong><br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-network.svg" width="32" alt=""><br><strong>Infrastructure and networks</strong><br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-terminal.svg" width="32" alt=""><br><strong>Automation</strong></td>
-    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-shield.svg" width="32" alt=""><br><strong>Cybersecurity</strong></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-terminal.svg" width="32" alt=""><br><strong>Automation</strong><br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-shield.svg" width="32" alt=""><br><strong>Cybersecurity</strong><br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
   </tr>
 </table>
 
@@ -33,12 +33,12 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-music.svg" width="32" alt=""><br><strong>Music</strong><br>Multi-instrumentalist</td>
-    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-math.svg" width="32" alt=""><br><strong>Mathematics</strong><br>Logic and problem-solving</td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-music.svg" width="32" alt=""><br><strong>Music</strong><br>Multi-instrumentalist<br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-math.svg" width="32" alt=""><br><strong>Mathematics</strong><br>Logic and problem-solving<br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-game.svg" width="32" alt=""><br><strong>Gaming</strong><br>Strategy, FPS and puzzles</td>
-    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-video.svg" width="32" alt=""><br><strong>Video editing</strong><br>Audiovisual production</td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-game.svg" width="32" alt=""><br><strong>Gaming</strong><br>Strategy, FPS and puzzles<br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
+    <td width="50%" align="center" valign="middle"><img src="assets/card-width.svg" width="400" height="1" alt=""><br><img src="assets/interest-video.svg" width="32" alt=""><br><strong>Video editing</strong><br>Audiovisual production<br><img src="assets/card-width.svg" width="400" height="1" alt=""></td>
   </tr>
 </table>
 
